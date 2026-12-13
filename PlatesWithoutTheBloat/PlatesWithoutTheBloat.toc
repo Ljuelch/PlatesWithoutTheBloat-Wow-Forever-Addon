@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: PlatesWithoutTheBloat
+## Notes: Name above the nameplate, class icon, custom health text, debuffs, buffs and cast bar. Settings: /pwtb or /bloat
+## Notes-deDE: Name über der Nameplate, Klassen-Icon, eigene Lebensanzeige, Debuffs, Buffs und Zauberleiste. Einstellungen mit /pwtb oder /bloat
+## Author: Tafkat
+## Version: 1.0.1
+## IconTexture: Interface\AddOns\PlatesWithoutTheBloat\icon
+## SavedVariables: PlatesWithoutTheBloatDB, TafkatSimpleNamesDB
+## SavedVariablesPerCharacter: PlatesWithoutTheBloatChar, TafkatSimpleNamesChar
+
+Locale_EN.lua
+PlatesWithoutTheBloat.lua
